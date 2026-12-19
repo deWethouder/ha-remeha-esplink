@@ -6,7 +6,7 @@ Een lokale HACS-integratie voor de Remeha Calenta 40L. Home Assistant leest de k
 
 ## Installeren
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=deWethouder&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=deWethouder&repository=ha-remeha-esplink&category=integration)
 
 1. Open **Remeha ESP-Link** via de knop. Je kunt dit project ook handmatig als **aangepaste repository** aan HACS toevoegen met categorie **Integratie**.
 2. Download **Remeha ESP-Link** en herstart Home Assistant.
