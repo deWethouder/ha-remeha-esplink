@@ -6,7 +6,7 @@ Monitor a Remeha Calenta 40L locally through the ESP-Link serial-to-TCP bridge. 
 
 ## Installation
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=deWethouder&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=deWethouder&repository=ha-remeha-esplink&category=integration)
 
 1. Open **Remeha ESP-Link** using the button above, or add this repository to HACS as a custom repository in the **Integration** category.
 2. Download **Remeha ESP-Link** and restart Home Assistant.
