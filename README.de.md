@@ -3,7 +3,7 @@
 [Nederlands](README.nl.md) · [English](README.md)
 
 > [!IMPORTANT]
-> **Dieses Projekt wird nicht mehr gepflegt.** Der Nachfolger [Remeha Gateway](https://github.com/RPJacobs/ha-remeha-gateway) verwendet einen ESP32 mit Tasmota und MQTT. [Installationsanleitung](https://github.com/RPJacobs/ha-remeha-gateway/blob/main/README.de.md) · [Aktuelle Version](https://github.com/RPJacobs/ha-remeha-gateway/releases/latest)
+> **Dieses Projekt wird nicht mehr gepflegt.** Der Nachfolger [Remeha Gateway](https://github.com/deWethouder/ha-remeha-gateway) verwendet einen ESP32 mit Tasmota und MQTT. [Installationsanleitung](https://github.com/deWethouder/ha-remeha-gateway/blob/main/README.de.md) · [Aktuelle Version](https://github.com/deWethouder/ha-remeha-gateway/releases/latest)
 >
 > Die Umstellung erfolgt manuell. Sichern Sie Home Assistant, stoppen Sie den ESP-Link-Client und prüfen Sie anschließend die Verweise in Dashboards und Automatisierungen. Die bisherige Dokumentation bleibt unten verfügbar.
 
@@ -11,7 +11,7 @@ Diese Integration liest einen Remeha Calenta 40L über die serielle TCP-Brücke 
 
 ## Installation
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=deWethouder&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=deWethouder&repository=ha-remeha-esplink&category=integration)
 
 1. Öffne **Remeha ESP-Link** über die Schaltfläche oder füge dieses Repository manuell in HACS als **Integration** hinzu. Installiere die Integration und starte Home Assistant neu.
 2. Öffne **Einstellungen → Geräte & Dienste → Integration hinzufügen → Remeha ESP-Link**. Gib Host und Port von ESP-Link ein. Der Standardport ist **23**, die getestete Baudrate beträgt **9600 Baud**.

@@ -194,6 +194,6 @@ if (!customElements.get(element)) {
     strategyType: "dashboard",
     name: `${name} · Remeha ESP-Link`,
     description,
-    documentationURL: "https://github.com/RPJacobs/ha-remeha-esplink#keteldashboard",
+    documentationURL: "https://github.com/deWethouder/ha-remeha-esplink#keteldashboard",
   });
 }

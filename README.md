@@ -3,7 +3,7 @@
 **English** · [Nederlands](README.nl.md) · [Deutsch](README.de.md)
 
 > [!IMPORTANT]
-> **This project is no longer maintained.** Continue with [Remeha Gateway](https://github.com/RPJacobs/ha-remeha-gateway), the successor for ESP32 with Tasmota and MQTT. [Installation guide](https://github.com/RPJacobs/ha-remeha-gateway#1-prepare-the-esp32) · [Latest release](https://github.com/RPJacobs/ha-remeha-gateway/releases/latest)
+> **This project is no longer maintained.** Continue with [Remeha Gateway](https://github.com/deWethouder/ha-remeha-gateway), the successor for ESP32 with Tasmota and MQTT. [Installation guide](https://github.com/deWethouder/ha-remeha-gateway#1-prepare-the-esp32) · [Latest release](https://github.com/deWethouder/ha-remeha-gateway/releases/latest)
 >
 > Migration is manual. Back up Home Assistant, stop the ESP-Link client and check your dashboard and automation references after switching. The original documentation remains below for existing installations.
 
@@ -11,7 +11,7 @@ Monitor a Remeha Calenta 40L locally through the ESP-Link serial-to-TCP bridge. 
 
 ## Installation
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=deWethouder&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=deWethouder&repository=ha-remeha-esplink&category=integration)
 
 1. Open **Remeha ESP-Link** using the button above, or add this repository to HACS as a custom repository in the **Integration** category.
 2. Download **Remeha ESP-Link** and restart Home Assistant.

@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md)
 
 > [!IMPORTANT]
-> **Dit project wordt niet meer onderhouden.** Stap over op [Remeha Gateway](https://github.com/RPJacobs/ha-remeha-gateway), de opvolger voor ESP32 met Tasmota en MQTT. [Installatiehandleiding](https://github.com/RPJacobs/ha-remeha-gateway/blob/main/README.nl.md) · [Nieuwste versie](https://github.com/RPJacobs/ha-remeha-gateway/releases/latest)
+> **Dit project wordt niet meer onderhouden.** Stap over op [Remeha Gateway](https://github.com/deWethouder/ha-remeha-gateway), de opvolger voor ESP32 met Tasmota en MQTT. [Installatiehandleiding](https://github.com/deWethouder/ha-remeha-gateway/blob/main/README.nl.md) · [Nieuwste versie](https://github.com/deWethouder/ha-remeha-gateway/releases/latest)
 >
 > Overstappen gaat handmatig. Maak een back-up van Home Assistant, stop de ESP-Link-client en controleer na de overstap je dashboards en automatiseringen. Hieronder staat de oorspronkelijke documentatie voor bestaande installaties.
 
@@ -11,7 +11,7 @@ Een lokale HACS-integratie voor de Remeha Calenta 40L. Home Assistant leest de k
 
 ## Installeren
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=RPJacobs&repository=ha-remeha-esplink&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?owner=deWethouder&repository=ha-remeha-esplink&category=integration)](https://my.home-assistant.io/redirect/hacs_repository/?owner=deWethouder&repository=ha-remeha-esplink&category=integration)
 
 1. Open **Remeha ESP-Link** via de knop. Je kunt dit project ook handmatig als **aangepaste repository** aan HACS toevoegen met categorie **Integratie**.
 2. Download **Remeha ESP-Link** en herstart Home Assistant.
